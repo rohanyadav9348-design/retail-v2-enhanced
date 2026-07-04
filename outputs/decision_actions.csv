@@ -1,0 +1,9 @@
+type,priority,icon,product,stock_code,action,reason,cost_est,urgency_days,segment,n_customers
+INVENTORY,Critical,🚨,Product 15,P015,Order 157 units by Sunday 12 Jul,Stock runs out in ~20 days at current velocity (3.4 units/day). Trend: Growing.,"£1,962.50",20.0,,
+INVENTORY,High,⚠️,Product 13,P013,Order 153 units by Sunday 12 Jul,Stock runs out in ~20 days at current velocity (3.4 units/day). Trend: Growing.,"£1,759.50",20.0,,
+INVENTORY,High,⚠️,Product 2,P002,Order 212 units by Monday 13 Jul,Stock runs out in ~21 days at current velocity (3.4 units/day). Trend: Growing.,"£1,272.00",21.0,,
+INVENTORY,High,⚠️,Product 11,P011,Order 148 units by Monday 13 Jul,Stock runs out in ~21 days at current velocity (3.1 units/day). Trend: Declining.,"£1,554.00",21.0,,
+CUSTOMER,High,⚠️,,,Launch win-back campaign to 2 at-risk customers,These customers used to buy regularly but have gone quiet. A 10–15% voucher within 7 days can recover 20–30% of them.,,,At-Risk,2.0
+CUSTOMER,Medium,📧,,,Send re-engagement email to 3 lost customers,"Haven't purchased in 90+ days. 'We miss you' email with strong incentive — low cost, some recoverable.",,,Lost Customers,3.0
+CUSTOMER,Medium,🏆,,,Reward 2 VIP champions with early access or loyalty perks,Your highest-value customers. Strengthen loyalty to prevent churn — far cheaper than acquiring new ones.,,,VIP Champions,2.0
+CUSTOMER,Low,💚,,,Send personalised thank-you + upsell offer to 3 loyal customers,Already engaged. A small personalised offer can increase average basket size by 10–20%.,,,Loyal Regulars,3.0

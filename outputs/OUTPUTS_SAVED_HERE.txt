@@ -1,0 +1,7 @@
+All generated charts and CSV files will be saved here after running:
+
+  python run_pipeline.py
+
+or
+
+  streamlit run app.py
